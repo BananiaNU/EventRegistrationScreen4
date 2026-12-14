@@ -1,45 +1,58 @@
 <?xml version="1.0" encoding="utf-8"?>
-
-<RelativeLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
-    android:layout_height="wrap_content"
-    android:padding="24dp" >
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
     <TextView
-        android:id="@+id/titleLabel"
+        android:id="@+id/tvTitle"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Event Registration"
         android:textSize="24sp"
         android:textStyle="bold" />
+
     <TextView
-        android:id="@+id/emailLabel"
+        android:id="@+id/tvEmailLabel"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Student Email"
-        android:textSize="16sp"
-        android:labelFor="@+id/emailField"
-        android:layout_marginTop="20dp" />
+        android:layout_below="@id/tvTitle"
+        android:layout_marginTop="20dp"
+        android:labelFor="@id/etEmail"
+        android:text="Student Email" />
+
     <EditText
-        android:id="@+id/emailField"
+        android:id="@+id/etEmail"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:hint="Enter your Student Email: "
-        android:inputType="textEmailAddress"
-        android:singleLine="true"/>
+        android:layout_below="@id/tvEmailLabel"
+        android:hint="Enter your student email"
+        android:inputType="textEmailAddress" />
+
     <TextView
-        android:id="@+id/statusLabel"
-        android:layout_width="match_parent"
+        android:id="@+id/tvStatus"
+        android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Registration status will appear here."
-        android:textSize="16sp"
-        android:layout_marginTop="16dp"/>
+        android:layout_below="@id/etEmail"
+        android:layout_marginTop="16dp"
+        android:text="Status: Not registered" />
+
     <Button
-        android:id="@+id/registerButton"
-        android:layout_width="match_parent"
+        android:id="@+id/ButtonRegistration"
+        android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:text="Register"
-        android:layout_marginTop="12dp"/>
+        android:layout_below="@id/tvStatus"
+        android:layout_marginTop="12dp"
+        android:layout_alignParentEnd="true"
+        android:text="Register" />
 
+    <Button
+        android:id="@+id/btnSwitch"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/ButtonRegistration"
+        android:layout_marginTop="12dp"
+        android:layout_alignParentEnd="true"
+        android:text="Switch to Linear Layout" />
 
-    </RelativeLayout>
+</RelativeLayout>
